@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+*.tgz
+node_modules/
+.env*
+*.dxf
+*.dwg
+*.pdf
+*.png
+*.zip
+*.log
+assets/*
+!assets/index.json
+out*/
